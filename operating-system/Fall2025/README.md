@@ -15,6 +15,14 @@
 
 ## منابع آموزشی
 
+### تمرین‌ها
+
+- [OS_HW1.pdf](assignments/OS_HW1.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1029769)
+- [OS_HW2.pdf](assignments/OS_HW2.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1047171)
+- [OS_HW3.pdf](assignments/OS_HW3.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1056065)
+- [OS_HW4.pdf](assignments/OS_HW4.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1062041)
+- [OS_HW5.pdf](assignments/OS_HW5.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1067850)
+
 ### پروژه‌ها
 
 - [OS_Proj_Phase2.pdf](projects/OS_Proj_Phase2.pdf)
