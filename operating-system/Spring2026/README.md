@@ -1,86 +1,69 @@
-# سیستم‌عامل | بهار ۱۴۰۵
+# Operating Systems · Spring 2026
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 01
+- **Instructor** · Dr. Nastooh Taheri Javan
+- **Teaching Assistant** · Arvin Amirhosseini
+- **Teaching team** · Parsa Asadi, Mahan Zavari, Mohammad Javad Akbari, Amin Rezaeian Lanbaran, and Behrad Elmi
 
-- **استاد:** دکتر نستوه طاهری جوان
-- **آروین امیرحسینی:** تدریسیار. عنوان سرتدریسیار در منابع تأییدشدهٔ این گروه مشخص نشده است.
-- **تدریسیاران معرفی‌شده در کانال درس:** پارسا اسدی، ماهان زواری، محمدجواد اکبری، امین رضائیان لنبران
-- بهراد علمی هم با وضعیت «بدون هیچ نقشی» در Courses ثبت شده است.
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=110417) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=110417)
+## Assignment and project schedule
 
-## کانال‌های درس
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-- [t.me · os_spring2026](https://t.me/os_spring2026)
-- [ble.ir · os_spring2026](https://ble.ir/os_spring2026)
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | 2026-04-12 00:00 | 2026-04-25 23:59 |
+| Homework 2 | 2026-04-27 00:00 | 2026-05-12 23:59 |
+| Homework 3 | 2026-05-19 00:00 | 2026-06-02 23:59 |
+| Homework 4 | 2026-06-08 00:00 | 2026-06-22 23:59 |
+| Homework 5 | 2026-06-24 00:00 | 2026-07-08 23:59 |
+| Final project | — | 2026-07-15 23:59 |
 
-## منابع آموزشی
+## Student rosters
 
-### تمرین‌ها
+Names are romanized from the enrollment records.
 
-- [OS_HW1.pdf](assignments/OS_HW1.pdf)
-- [OS_HW2.pdf](assignments/OS_HW2.pdf)
-- [OS_HW3.pdf](assignments/OS_HW3.pdf)
-- [OS_HW4.pdf](assignments/OS_HW4.pdf) · 2026-06-08 03:06 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/7)
-- [OS_HW5.pdf](assignments/OS_HW5.pdf) · 2026-06-24 04:31 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/10)
+<details>
+<summary>Section 01 · 37 students</summary>
 
-### پروژه‌ها
+- Ezzat Allah Ahmadi
+- Mohammadmahdi Baseri
+- Ali Mokhtar Bakhtiari
+- Matin Badri Zadeh
+- Ilia Habibian Fard
+- Mohammadreza Hassan Zadeh Kordabadi
+- Parsa Hamidi
+- Ahmad Shakib Heidari
+- Arman Dehghan Monshadi
+- Seyed Mohammadreza Razavian Amraei
+- Bahar Rafi Nejad
+- Saba Saadat Nia
+- Mohammadamin Sharblou Oghli
+- Mohammad Jafar Saberi
+- Mohsen Salehi Asfichi
+- Heba Assaf
+- Atena Askari Doulabi
+- Seyed Amirmahdi Oudi
+- Negin Eyni Pour
+- Mostafa Ghasemi
+- Melika Ghasemi Pour
+- Mohammadmahdi Ghorbi Derakhtanjani
+- Parsa Maher
+- Zabih Allah Mohammadi
+- Pouria Mahmoudzadeh
+- Aida Mardaneh Khaneghah Sofla
+- Mohaddeseh Moghaddam
+- Mehrad Mahdavi
+- Masih Mahdavi Nia
+- Mahdiar Mirmohammadsadeghi
+- Bardia Nasiri
+- Ronak Nourazar Khoshkenab
+- Gholam Reza Hemmat
+- Amirhossein Pouri
+- Mahdi Chakameh
+- Alireza Kefayati
+- Benyamin Yaghoubi
 
-- [Project.pdf](projects/Project.pdf) · 2026-06-11 15:37 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/8)
-
-### پاسخ‌نامه‌ها
-
-- [OS_HW3_ANS.pdf](solutions/OS_HW3_ANS.pdf) · 2026-07-09 08:08 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/15)
-- [OS_HW4_ANS.pdf](solutions/OS_HW4_ANS.pdf) · 2026-07-09 08:08 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/16)
-- [OS_HW5_ANS.pdf](solutions/OS_HW5_ANS.pdf) · 2026-07-09 08:08 تهران (انتشار در کانال) · [منبع](https://t.me/os_spring2026/17)
-
-### اسلایدهای درس
-
-- [Chapter-01-Introduction.pdf](slides/Chapter-01-Introduction.pdf) · [منبع](https://courses.aut.ac.ir/mod/resource/view.php?id=1113078)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 01 · 37 دانشجو
-
-- عزت الله احمدی
-- محمدمهدی باصری
-- علی مختار بختیاری
-- متین بدری زاده
-- ایلیا حبیبیان فرد
-- محمدرضا حسن زاده کردابادی
-- پارسا حمیدی
-- احمد شکیب حیدری
-- ارمان دهقان منشادی
-- سیدمحمدرضا رضویان امرئی
-- بهار رفیع نژاد
-- صبا سعادت نیا
-- محمدامین شربلواوغلی
-- محمد جعفر صابری
-- محسن صالحی اسفیچی
-- هبه عساف
-- اتنا عسکری دولابی
-- سیدامیرمهدی عودی
-- نگین عینی پور
-- مصطفی قاسمی
-- ملیکا قاسمی پور
-- محمدمهدی قربی درختنجانی
-- پارسا ماهر
-- ذبیح الله محمدی
-- پوریا محمودزاده
-- ایدا مردانه خانقاه سفلی
-- محدثه مقدم
-- مهراد مهدوی
-- مسیح مهدوی نیا
-- مهدیار میرمحمدصادقی
-- بردیا نصیری
-- روناک نوراذرخشکناب
-- غلام رضا همت
-- امیرحسین پوری
-- مهدی چکامه
-- علیرضا کفایتی
-- بنیامین یعقوبی
+</details>

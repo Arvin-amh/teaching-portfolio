@@ -1,86 +1,75 @@
-# شبکه‌های کامپیوتری | پاییز ۱۴۰۴
+# Computer Networks · Fall 2025
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 01
+- **Instructor** · Dr. Masoud Sabaei
+- **Teaching Assistant** · Arvin Amirhosseini
+- **Teaching team** · Ali Jalilvand, Mehrnaz Sahebi, Mahdi Mobini, and Leila Sadat Mohseni Farashah
 
-- **استاد:** دکتر مسعود صبایی
-- **آروین امیرحسینی:** تدریسیار. عنوان سرتدریسیار در منابع تأییدشدهٔ این گروه مشخص نشده است.
-- **نام‌های دارای وضعیت «بدون هیچ نقشی» در Courses:** علی جلیلوند، مهرناز صاحبی، مهدی مبینی، لیلاالسادات محسنی فراشاه
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=98832) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=98832)
+## Assignment and project schedule
 
-## کانال‌های درس
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-- [t.me · CN_Fall2025](https://t.me/CN_Fall2025)
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | — | 2025-10-16 23:59 |
+| Homework 2 | — | 2025-10-28 23:59 |
+| Homework 3 | 2025-10-28 00:00 | 2025-11-11 23:59 |
+| Homework 4 | 2025-11-11 00:00 | 2025-11-25 23:59 |
+| Homework 5 | 2025-11-25 00:00 | 2025-12-16 23:59 |
+| Homework 6 | 2025-12-25 00:00 | 2026-01-29 23:59 |
+| Homework 7 | 2025-12-31 00:00 | 2026-01-30 21:00 |
 
-## منابع آموزشی
+## Student rosters
 
-### تمرین‌ها
+Names are romanized from the enrollment records.
 
-- [CN-Fall2025-HW#1.pdf](assignments/CN-Fall2025-HW%231.pdf)
-- [CN-Fall2025-HW#2.pdf](assignments/CN-Fall2025-HW%232.pdf)
-- [CN-Fall2025-HW#3.pdf](assignments/CN-Fall2025-HW%233.pdf)
-- [CN-Fall2025-HW#4.pdf](assignments/CN-Fall2025-HW%234.pdf)
-- [CN-Fall2025-HW#5.pdf](assignments/CN-Fall2025-HW%235.pdf)
-- [CN-Fall2025-HW#6.pdf](assignments/CN-Fall2025-HW%236.pdf)
-- [CN-Fall2025-HW#7.pdf](assignments/CN-Fall2025-HW%237.pdf)
+<details>
+<summary>Section 01 · 42 students</summary>
 
-### پاسخ‌نامه‌ها
+- Samina Arbabi
+- Ilia Asadi Zeidabadi
+- Amirmohammad Asadi Lakeh
+- Mohammadali Aghaei Meybodi
+- Bahram Emami
+- Amirabbas Entezari
+- Parsa Exir
+- Mohammad Jafarbeiglou
+- Mohammadrafi Hajili Douji
+- Azizollah Habibi
+- Mohammadhossein Hassan Pour
+- Seyed Mohammadmahdi Hosseini
+- Seyed Hesam al-Din Hosseinian
+- Mohammadali Khosh Kam
+- Arian Kheirandish
+- Seyed Ali Mohammad Dastan
+- Amirhassan Rezaei Banis
+- Kiana Rahbari
+- Mohammadesmaeil Zarei
+- Mobin Zaki
+- Mozhdeh Shakerian
+- Dorsa Shabanian
+- Mohammad Shaker Shamsi
+- Amirhossein Shahabi
+- Sina Sadeghi
+- Mostafa Sadeghi
+- Morteza Sadeghi
+- Ali Reza Safari
+- Amirhossein Aghighi
+- Moein Enayati
+- Mohammadamin Farah Bakhsh
+- Sajedeh Sadat Faghih
+- Mahdi Fallah
+- Pouria Fahimi
+- Forouzan Ghavidel Moafi
+- Mohammadhassan Mohammadkhani
+- Seyed Mohammadtaha Mirjafari
+- Ali Naseri Nia
+- Negar Hedayati
+- Mobina Kavousi Givshad
+- Negar Yadegari
+- Mohammad Yarahmadi
 
-- [CN-Fall2025-HW#1-Answers.pdf](solutions/CN-Fall2025-HW%231-Answers.pdf)
-- [CN-Fall2025-HW#2-Answers.pdf](solutions/CN-Fall2025-HW%232-Answers.pdf)
-- [CN-Fall2025-HW#3-Answers.pdf](solutions/CN-Fall2025-HW%233-Answers.pdf)
-- [CN-Fall2025-HW#4-Answers.pdf](solutions/CN-Fall2025-HW%234-Answers.pdf)
-- [CN-Fall2025-HW#6-Answers.pdf](solutions/CN-Fall2025-HW%236-Answers.pdf)
-- [CN-Fall2025-HW#7-Answers.pdf](solutions/CN-Fall2025-HW%237-Answers.pdf)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 01 · 42 دانشجو
-
-- سامینا اربابی
-- ایلیا اسدی زیدابادی
-- امیرمحمد اسدی لاکه
-- محمدعلی اقائی میبدی
-- بهرام امامی
-- امیرعباس انتظاری
-- پارسا اکسیر
-- محمد جعفربکلو
-- محمدرفیع حاجیلی دوجی
-- عزیزالله حبیبی
-- محمدحسین حسن پور
-- سیدمحمدمهدی حسینی
-- سیدحسام الدین حسینیان
-- محمدعلی خوش کام
-- ارین خیراندیش
-- سیدعلی محمد داستان
-- امیرحسن رضائی بنیس
-- کیانا رهبری
-- محمداسماعیل زارعی
-- مبین زکی
-- مژده شاکریان
-- درسا شعبانیان
-- محمد شاکر شمسی
-- امیرحسین شهابی
-- سینا صادقی
-- مصطفی صادقی
-- مرتضی صادقی
-- علی رضا صفری
-- امیرحسین عقیقی
-- معین عنایتی
-- محمدامین فرح بخش
-- ساجده سادات فقیه
-- مهدی فلاح
-- پوریا فهیمی
-- فروزان قویدل معافی
-- محمدحسن محمدخانی
-- سیدمحمدطاها میرجعفری
-- علی ناصری نیا
-- نگار هدایتی
-- مبینا کاوسی گیوشاد
-- نگار یادگاری
-- محمد یاراحمدی
+</details>

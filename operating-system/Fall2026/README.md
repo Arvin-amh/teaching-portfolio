@@ -1,171 +1,143 @@
-# سیستم‌عامل | پاییز ۱۴۰۵
+# Operating Systems · Fall 2026
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 01
+- **Instructor** · Dr. Nastooh Taheri Javan
+- **Head Teaching Assistant** · Arvin Amirhosseini, Sections 01 and 02
+- **Homework team** · Parsa Asadi, Bardia Nasiri, Amirhossein Pouri, Ronak Nourazar, and Mohammadreza Razavian
+- **Project team** · Mahan Zavari, Alireza Nikouei, and Pouria Fahimi
+- **Additional course staff** · Behrad Elmi
 
-- **استاد:** دکتر نستوه طاهری جوان
-- **آروین امیرحسینی:** سرتدریسیار.
-- **نام‌های دارای وضعیت «بدون هیچ نقشی» در Courses:** پارسا اسدی، ماهان زواری، بهراد علمی
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=115044) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=115044)
+## Assignment and project schedule
 
-### گروه 02
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-- **استاد:** دکتر نستوه طاهری جوان
-- **آروین امیرحسینی:** سرتدریسیار.
-- **نام‌های دارای وضعیت «بدون هیچ نقشی» در Courses:** پارسا اسدی، ماهان زواری، بهراد علمی، بردیا نصیری، علیرضا نیکوئی، امیرحسین پوری
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=115056) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=115056)
+### Sections 01 and 02
 
-### تیم مشترک دو گروه
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | 2026-10-15 00:00 | 2026-10-29 23:59 |
+| Homework 2 · Part A | 2026-11-01 00:00 | 2026-11-09 23:59 |
+| Homework 2 · Part B | 2026-11-01 00:00 | 2026-11-18 23:59 |
+| Homework 3 | 2026-11-22 00:00 | 2026-12-04 23:59 |
+| Project phase 1 | 2026-11-10 00:00 | 2026-12-06 23:59 |
 
-- **تیم تمرین:** پارسا اسدی، بردیا نصیری، امیرحسین پوری، روناک نورآذر، محمدرضا رضویان.
-- **تیم پروژه:** ماهان زواری، علیرضا نیکوئی، پوریا فهیمی.
-- [معرفی تیم تدریس در کانال درس](https://t.me/OS_Fall2026/6)
+## Student rosters
 
-## کانال‌های درس
+Names are romanized from the enrollment records.
 
-- [t.me · OS_Fall2026](https://t.me/OS_Fall2026)
+<details>
+<summary>Section 01 · 52 students</summary>
 
-## منابع آموزشی
+- Sana Abdali Hassanvand
+- Arash Akhlaqi Darvish
+- Zahra Alghobaisi
+- Mohammadparsa Anbardaran
+- Shakoura Akbarpourfard
+- Shayesteh Akbari
+- Ali Babamirsatehi
+- Saba Bagheri
+- Mohammadmahdi Behrouzi
+- Hannaneh Behzad
+- Amirpasha Tireh Ei
+- Parsa Samareh Afsari
+- Parnian Javadi
+- Hasti Habib Zadeh Momen
+- Behrad Hozouri
+- Pendar Rabiei Roudsari
+- Erfan Rajabi Ghomi
+- Yasna Rezaeian Attari
+- Mohammad Milad Rezaei
+- Zeinab Rafi Zadeh
+- Alireza Sarabi
+- Shanli Samie Nejad
+- Seyed Danial Seyedi
+- Nazli Shayan
+- Alireza Shafaghi
+- Farhad Shams Abadi
+- Abolfazl Shirafkan Fadafan
+- Reyhaneh Shirzadian
+- Faeqeh Shirmohammadi
+- Melina Shiri Zadeh
+- Amirreza Salehi Sani
+- Mohammadhassan Zeighami
+- Mehrdad Abedi
+- Mahan Fath Allah Pourkami
+- Mohammadmobin Foroughi Far
+- Masoumeh Qansouh Alghouri
+- Arash Mobasheri
+- Mohammadsadra Mohammadpour
+- Ava Mostanbat
+- Noushin Sadat Motamedolshariati
+- Ali Moghaddam
+- Behrad Mirzapour
+- Baran Mirfakhraei
+- Ariana Nazari
+- Parsa Nouri Dalouei
+- Mehrad Nayyeri
+- Artina Hemmati
+- Abdolmosavvar Vadan
+- Farhad Pourkaveh
+- Ali Kardan
+- Niayesh Kordestani
+- Amirmahdi Gol Ahmar
 
-### تمرین‌ها
+</details>
 
-- [OS_1405_Fall_HW1.pdf](shared/assignments/OS_1405_Fall_HW1.pdf) · 2026-10-15 20:44 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/13)
-- [OS_1405_Fall_HW2.pdf](shared/assignments/OS_1405_Fall_HW2.pdf) · 2026-11-01 12:56 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/21)
-- [OS_1405_Fall_HW3.pdf](shared/assignments/OS_1405_Fall_HW3.pdf) · 2026-11-22 01:54 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/32)
+<details>
+<summary>Section 02 · 50 students</summary>
 
-### پروژه‌ها
+- Arian Ebrahimi Zarch
+- Mohammadhadi Abkar
+- Parsa Eslami Babahaidari
+- Mohammadparsa Esmaeili
+- Saeed Eghbali
+- Reza Amanlou
+- Mohammadamin Agahi Fard
+- Mohammadamin Baghban Vali
+- Helia Bagheri
+- Alireza Bolhasani
+- Abolfazl Tajik
+- Hossein Taghi Zadeh
+- Narges Takallou
+- Asal Jalil Zadeh
+- Ali Javaheri Tehrani
+- Seyed Mohammadreza Hamidi
+- Radman Heidari
+- Soheil Heidari Shayegan
+- Reza Shalchian Tabrizi
+- Seyed Mohammadtaha Shahrokh
+- Fatemeh Shahriari Kahkeshi
+- Amirhossein Shouri Zadeh
+- Zahra Sheikhi Ghahi
+- Shokrollah Ziaei
+- Arshia Tahmasb Nejad
+- Ali Azizi
+- Seyedeh Hanieh Feiz Hosseini
+- Sheida Ghasemi
+- Omidreza Ghorbani
+- Seyed Arslan Loghmani
+- Amirmohammad Maleki
+- Mahsa Majzoubi
+- Ali Mohammadi
+- Ahmad Soheil Modaghegh
+- Mohammadhossein Mortezaei
+- Seyed Mohammad Mousavi
+- Seyed Mohammadbagher Mousavi
+- Seyed Hamed Mirdehghan Ashkezari
+- Mohammad Mirza Kalhori
+- Habib Allah Nabi Zadeh
+- Ashkan Najdmazhar
+- Alireza Nourouzbeyki
+- Kiana Nikounam Tousi
+- Mobina Herati
+- Mahdi Payandeh
+- Ghazal Posht Kouhi
+- Amirparsa Gorji
+- Setayesh Yavari
+- Shadi Yousef Abadi
+- Zahra Yeganeh Khoshhal
 
-- [OS_Proj_Phase1.pdf](shared/projects/OS_Proj_Phase1.pdf) · 2026-11-10 18:20 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/28)
-
-### پاسخ‌نامه‌ها
-
-- [OS_HW2b_Solutions.pdf](shared/solutions/OS_HW2b_Solutions.pdf) · 2026-12-05 11:59 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/39)
-- [OS_Quiz1_AnswerKey.pdf](shared/solutions/OS_Quiz1_AnswerKey.pdf) · 2026-12-06 17:33 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/40)
-
-### نمونه‌سؤال‌ها
-
-- [OS_1405_Spring_HW1.pdf](shared/sample-questions/OS_1405_Spring_HW1.pdf) · 2026-10-23 13:30 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/16)
-
-### اسلایدهای درس
-
-- [Chapter_1_1405.pdf](shared/slides/Chapter_1_1405.pdf) · [منبع](https://courses.aut.ac.ir/mod/resource/view.php?id=1185493)
-
-## پیوست‌های منتشرشده در تلگرام
-
-- [تمرین دوم](https://t.me/OS_Fall2026/21) · [تمرین سوم](https://t.me/OS_Fall2026/32)
-- [پاسخ تمرین اول](https://t.me/OS_Fall2026/23) · [پاسخ بخش اول تمرین دوم](https://t.me/OS_Fall2026/27) · [پاسخ تمرین سوم](https://t.me/OS_Fall2026/42)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 01 · 52 دانشجو
-
-- ثنا ابدالی حسنوند
-- ارش اخلاقی درویش
-- زهرا القبیسی
-- محمدپارسا انبارداران
-- شکورا اکبرپورفرد
-- شایسته اکبری
-- علی بابامیرساطحی
-- صبا باقری
-- محمدمهدی بهروزی
-- حنانه بهزاد
-- امیرپاشا تیره ئی
-- پارسا ثمره افسری
-- پرنیان جوادی
-- هستی حبیب زاده مومن
-- بهراد حضوری
-- پندار ربیعی رودسری
-- عرفان رجبی قمی
-- یسنا رضائیان عطاری
-- محمد میلاد رضایی
-- زینب رفیع زاده
-- علیرضا سرابی
-- شانلی سمیع نژاد
-- سیددانیال سیدی
-- نازلی شایان
-- علیرضا شفقی
-- فرهاد شمس ابادی
-- ابوالفضل شیرافکن فدافن
-- ریحانه شیرزادیان
-- فائقه شیرمحمدی
-- ملینا شیری زاده
-- امیررضا صالحی ثانی
-- محمدحسن ضیغمی
-- مهرداد عابدی
-- ماهان فتح اله پورکامی
-- محمدمبین فروغی فر
-- معصومه قانصوه الغوری
-- ارش مبشری
-- محمدصدرا محمدپور
-- اوا مستنبط
-- نوشین سادات معتمدالشریعتی
-- علی مقدم
-- بهراد میرزاپور
-- باران میرفخرائی
-- ارینا نظری
-- پارسا نوری دلوئی
-- مهراد نیری
-- ارتینا همتی
-- عبدالمصور ودان
-- فرهاد پورکاوه
-- علی کاردان
-- نیایش کردستانی
-- امیرمهدی گل احمر
-
-### گروه 02 · 50 دانشجو
-
-- ارین ابراهیمی زارچ
-- محمدهادی ابکار
-- پارسا اسلامی باباحیدری
-- محمدپارسا اسمعیلی
-- سعید اقبالی
-- رضا امانلو
-- محمدامین اگاهی فرد
-- محمدامین باغبان والی
-- هلیا باقری
-- علیرضا بوالحسنی
-- ابوالفضل تاجیک
-- حسین تقی زاده
-- نرگس تکلو
-- عسل جلیل زاده
-- علی جوهری طهرانی
-- سیدمحمدرضا حمیدی
-- رادمان حیدری
-- سهیل حیدری شایگان
-- رضا شالچیان تبریزی
-- سیدمحمدطاها شاهرخ
-- فاطمه شهریاری کاهکشی
-- امیرحسین شوری زاده
-- زهرا شیخی قهی
-- شکرالله ضیایی
-- عرشیا طهماسب نژاد
-- علی عزیزی
-- سیده حانیه فیض حسینی
-- شیدا قاسمی
-- امیدرضا قربانی
-- سیدارسلان لقمانی
-- امیرمحمد مالکی
-- مهسا مجذوبی
-- علی محمدی
-- احمد سهیل مدقق
-- محمدحسین مرتضائی
-- سیدمحمد موسوی
-- سیدمحمدباقر موسوی
-- سیدحامد میردهقان اشکذری
-- محمد میرزاکلهری
-- حبیب الله نبی زاده
-- اشکان نجدمظهر
-- علیرضا نوروزبیکی
-- کیانا نیکونام طوسی
-- مبینا هراتی
-- مهدی پاینده
-- غزال پشت کوهی
-- امیرپارسا گرجی
-- ستایش یاوری
-- شادی یوسف ابادی
-- زهرا یگانه خوشحال
+</details>

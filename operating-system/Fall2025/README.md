@@ -1,83 +1,72 @@
-# سیستم‌عامل | پاییز ۱۴۰۴
+# Operating Systems · Fall 2025
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 01
+- **Instructor** · Dr. Seyed Ahmad Javadi
+- **Teaching Assistant** · Arvin Amirhosseini
+- **Teaching team** · Kaveh Ahmadi, Parsa Salamati Pour, Seyed Arian Mohseni, and Hossein Goudarzi Mojarrad
 
-- **استاد:** دکتر سیداحمد جوادی
-- **آروین امیرحسینی:** تدریسیار. عنوان سرتدریسیار در منابع تأییدشدهٔ این گروه مشخص نشده است.
-- **نام‌های دارای وضعیت «بدون هیچ نقشی» در Courses:** کاوه احمدی، پارسا سلامتی پور، سیدآرین محسنی، حسین گودرزی مجرد
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=101975) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=101975)
+## Assignment and project schedule
 
-کانال اطلاع‌رسانی این نیمسال در تلگرام با عنوان OS-Fall-2025 ثبت شده است.
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-## منابع آموزشی
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | 2025-10-11 00:00 | 2025-10-24 23:59 |
+| Homework 2 | 2025-11-11 00:00 | 2025-11-14 23:59 |
+| Homework 3 | 2025-12-02 00:00 | 2025-12-05 23:59 |
+| Homework 4 | 2025-12-19 00:00 | 2026-01-02 23:59 |
+| Homework 5 | 2026-01-02 00:00 | 2026-02-01 20:00 |
+| Project phase 1 | 2025-10-16 12:00 | 2025-11-14 23:59 |
+| Project phase 2 | 2025-12-02 00:00 | 2025-12-25 23:59 |
+| Project phase 3 | 2025-12-30 00:00 | 2026-02-05 23:59 |
 
-### تمرین‌ها
+## Student rosters
 
-- [OS_HW1.pdf](assignments/OS_HW1.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1029769)
-- [OS_HW2.pdf](assignments/OS_HW2.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1047171)
-- [OS_HW3.pdf](assignments/OS_HW3.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1056065)
-- [OS_HW4.pdf](assignments/OS_HW4.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1062041)
-- [OS_HW5.pdf](assignments/OS_HW5.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1067850)
+Names are romanized from the enrollment records.
 
-### پروژه‌ها
+<details>
+<summary>Section 01 · 38 students</summary>
 
-- [OS_Proj_Phase2.pdf](projects/OS_Proj_Phase2.pdf)
-- [OS_Proj_Phase3.pdf](projects/OS_Proj_Phase3.pdf)
-- [OS_Project_Phase1.pdf](projects/OS_Project_Phase1.pdf)
+- Mohammad Arian Ahmidi
+- Parsa Asadi
+- Alireza Athari Fard
+- Amirabbas Entezari
+- Mohammadjavad Akbari
+- Mahdieh Tahami
+- Fatemeh Tirandaz
+- Mohammadhossein Khatib Zadeh
+- Mohammadali Khosh Kam
+- Matin Dehghani Pour
+- Mobin Dowlat Khoy
+- Amirali Zakeri
+- Nikan Rajabi
+- Amirali Rahimi
+- Kasra Rezaei
+- Amin Rezaeian Lanbaran
+- Alireza Rezaei
+- Delaram Rouhani
+- Mahan Zavari
+- Mohammadmahdi Salmani Arani
+- Sadra Shadmehri
+- Shayan Shah Mohammadi
+- Dorsa Shabanian
+- Amirhossein Sabouri Khosroshahi
+- Alireza Sahraian
+- Ali Reza Safari
+- Mohammadsadreddin Ziaoddini
+- Pouria Fahimi
+- Nika Feizi
+- Fatemeh Ghanbari
+- Anita Lotfi
+- Mohammadreza Mobasheri Damneh
+- Sadaf Moradi
+- Erfan Mirzaei
+- Ali Nourbakhsh
+- Ali Nourouzi
+- Seyed Amirhossein Havaei
+- Parsa Parchi Firouzkouhi
 
-### اسلایدهای درس
-
-- [lecture1.pdf](slides/lecture1.pdf) · [منبع](https://courses.aut.ac.ir/mod/folder/view.php?id=1027540)
-- [lecture19.pdf](slides/lecture19.pdf) · [منبع](https://courses.aut.ac.ir/mod/folder/view.php?id=1027540)
-- [lecture2.pdf](slides/lecture2.pdf) · [منبع](https://courses.aut.ac.ir/mod/folder/view.php?id=1027540)
-- [lecture3.pdf](slides/lecture3.pdf) · [منبع](https://courses.aut.ac.ir/mod/folder/view.php?id=1027540)
-- [lecture9.pdf](slides/lecture9.pdf) · [منبع](https://courses.aut.ac.ir/mod/folder/view.php?id=1027540)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 01 · 38 دانشجو
-
-- محمدارین احمیدی
-- پارسا اسدی
-- علیرضا اطهری فرد
-- امیرعباس انتظاری
-- محمدجواد اکبری
-- مهدیه تهامی
-- فاطمه تیرانداز
-- محمدحسین خطیب زاده
-- محمدعلی خوش کام
-- متین دهقانی پور
-- مبین دولت خوی
-- امیرعلی ذاکری
-- نیکان رجبی
-- امیرعلی رحیمی
-- کسری رضائی
-- امین رضائیان لنبران
-- علیرضا رضایی
-- دلارام روحانی
-- ماهان زواری
-- محمدمهدی سلمانی ارانی
-- صدرا شادمهری
-- شایان شاه محمدی
-- درسا شعبانیان
-- امیرحسین صبوری خسروشاهی
-- علیرضا صحرائیان
-- علی رضا صفری
-- محمدصدرالدین ضیاالدینی
-- پوریا فهیمی
-- نیکا فیضی
-- فاطمه قنبری
-- انیتا لطفی
-- محمدرضا مباشری دمنه
-- صدف مرادی
-- عرفان میرزائی
-- علی نوربخش
-- علی نوروزی
-- سیدامیرحسین هوائی
-- پارسا پرچی فیروزکوهی
+</details>

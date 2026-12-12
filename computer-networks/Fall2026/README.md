@@ -1,119 +1,106 @@
-# شبکه‌های کامپیوتری | پاییز ۱۴۰۵
+# Computer Networks · Fall 2026
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 01
+- **Instructor** · Dr. Masoud Sabaei
+- **Head Teaching Assistant** · Arvin Amirhosseini
+- **Teaching team** · Parsa Exir, Forouzan Ghavidel, Amir Abbas Entezari, Dorsa Shabanian, and Mohammad Mahdi Hosseini
 
-- **استاد:** دکتر مسعود صبایی
-- **آروین امیرحسینی:** سرتدریسیار.
-- **تدریسیاران:** پارسا اکسیر، فروزان قویدل، امیرعباس انتظاری، درسا شعبانیان، محمدمهدی حسینی.
-- [معرفی تیم تدریس در کانال درس](https://t.me/CN_Fall2026)
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=113913) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=113913)
+## Assignment and project schedule
 
-## کانال‌های درس
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-- [t.me · CN_Fall2026](https://t.me/CN_Fall2026)
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | 2026-10-14 00:00 | 2026-10-26 23:59 |
+| Homework 2 | 2026-10-26 00:00 | 2026-11-09 23:59 |
+| Homework 3 | 2026-11-10 18:12 | 2026-11-23 23:59 |
+| Homework 4 | 2026-11-23 00:00 | 2026-12-07 23:59 |
+| Homework 5 | 2026-12-07 00:00 | 2026-12-21 23:59 |
 
-## منابع آموزشی
+## Student rosters
 
-### تمرین‌ها
+Names are romanized from the enrollment records.
 
-- [CN-Fall2026-HW#1.pdf](assignments/CN-Fall2026-HW%231.pdf)
-- [CN-Fall2026-HW#2.pdf](assignments/CN-Fall2026-HW%232.pdf)
-- [CN-Fall2026-HW#3.pdf](assignments/CN-Fall2026-HW%233.pdf)
-- [CN-Fall2026-HW#4.pdf](assignments/CN-Fall2026-HW%234.pdf)
-- [CN-Fall2026-HW#5.pdf](assignments/CN-Fall2026-HW%235.pdf)
+<details>
+<summary>Section 01 · 75 students</summary>
 
-### پاسخ‌نامه‌ها
+- Ezzat Allah Ahmadi
+- Arash Akhlaqi Darvish
+- Parsa Eslami Babahaidari
+- Saeed Eghbali
+- Zahra Alghobaisi
+- Reza Amanlou
+- Shakoura Akbarpourfard
+- Shayesteh Akbari
+- Ali Babamirsatehi
+- Helia Bagheri
+- Hannaneh Behzad
+- Alireza Bolhasani
+- Hossein Taghi Zadeh
+- Narges Takallou
+- Amirpasha Tireh Ei
+- Parsa Samareh Afsari
+- Asal Jalil Zadeh
+- Parnian Javadi
+- Mohammadreza Hassan Zadeh Kordabadi
+- Behrad Hozouri
+- Mohammadhossein Khatib Zadeh
+- Erfan Rajabi Ghomi
+- Yasna Rezaeian Attari
+- Mohammad Milad Rezaei
+- Seyed Mohammadreza Razavian Amraei
+- Zeinab Rafi Zadeh
+- Nazli Shayan
+- Alireza Shafaghi
+- Farhad Shams Abadi
+- Fatemeh Shahriari Kahkeshi
+- Zahra Sheikhi Ghahi
+- Abolfazl Shirafkan Fadafan
+- Mohammad Jafar Saberi
+- Mohammadhossein Samadi Foroushani
+- Mohammadhassan Zeighami
+- Mehrdad Abedi
+- Negin Eyni Pour
+- Mohammadmobin Foroughi Far
+- Mostafa Ghasemi
+- Melika Ghasemi Pour
+- Masoumeh Qansouh Alghouri
+- Omidreza Ghorbani
+- Mohammadmahdi Ghorbi Derakhtanjani
+- Anita Lotfi
+- Parsa Maher
+- Zabih Allah Mohammadi
+- Pouria Mahmoudzadeh
+- Ahmad Soheil Modaghegh
+- Mohammadhossein Mortezaei
+- Ava Mostanbat
+- Ali Moghaddam
+- Masih Mahdavi Nia
+- Seyed Mohammad Mousavi
+- Mohammad Mirza Kalhori
+- Baran Mirfakhraei
+- Aynaz Meymanat
+- Habib Allah Nabi Zadeh
+- Reyhaneh Najafi Khosroshahi
+- Ariana Nazari
+- Ronak Nourazar Khoshkenab
+- Ali Nourbakhsh
+- Alireza Nourouzbeyki
+- Mehrad Nayyeri
+- Artina Hemmati
+- Seyed Amirhossein Havaei
+- Abdolmosavvar Vadan
+- Ali Vakili Moghaddam
+- Mahdi Payandeh
+- Ghazal Posht Kouhi
+- Farhad Pourkaveh
+- Mahdi Chakameh
+- Alireza Kefayati
+- Amirparsa Gorji
+- Amirmahdi Gol Ahmar
+- Zahra Yeganeh Khoshhal
 
-- [CN-Fall2026-HW#1-Answers.pdf](solutions/CN-Fall2026-HW%231-Answers.pdf)
-- [CN-Fall2026-HW#2-Answers.pdf](solutions/CN-Fall2026-HW%232-Answers.pdf)
-- [CN-Fall2026-HW#3-Answers.pdf](solutions/CN-Fall2026-HW%233-Answers.pdf)
-
-### نمونه‌سؤال‌ها
-
-- [CN-Fall2026-MidtermSample.pdf](sample-questions/CN-Fall2026-MidtermSample.pdf)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 01 · 75 دانشجو
-
-- عزت الله احمدی
-- ارش اخلاقی درویش
-- پارسا اسلامی باباحیدری
-- سعید اقبالی
-- زهرا القبیسی
-- رضا امانلو
-- شکورا اکبرپورفرد
-- شایسته اکبری
-- علی بابامیرساطحی
-- هلیا باقری
-- حنانه بهزاد
-- علیرضا بوالحسنی
-- حسین تقی زاده
-- نرگس تکلو
-- امیرپاشا تیره ئی
-- پارسا ثمره افسری
-- عسل جلیل زاده
-- پرنیان جوادی
-- محمدرضا حسن زاده کردابادی
-- بهراد حضوری
-- محمدحسین خطیب زاده
-- عرفان رجبی قمی
-- یسنا رضائیان عطاری
-- محمد میلاد رضایی
-- سیدمحمدرضا رضویان امرئی
-- زینب رفیع زاده
-- نازلی شایان
-- علیرضا شفقی
-- فرهاد شمس ابادی
-- فاطمه شهریاری کاهکشی
-- زهرا شیخی قهی
-- ابوالفضل شیرافکن فدافن
-- محمد جعفر صابری
-- محمدحسین صمدی فروشانی
-- محمدحسن ضیغمی
-- مهرداد عابدی
-- نگین عینی پور
-- محمدمبین فروغی فر
-- مصطفی قاسمی
-- ملیکا قاسمی پور
-- معصومه قانصوه الغوری
-- امیدرضا قربانی
-- محمدمهدی قربی درختنجانی
-- انیتا لطفی
-- پارسا ماهر
-- ذبیح الله محمدی
-- پوریا محمودزاده
-- احمد سهیل مدقق
-- محمدحسین مرتضائی
-- اوا مستنبط
-- علی مقدم
-- مسیح مهدوی نیا
-- سیدمحمد موسوی
-- محمد میرزاکلهری
-- باران میرفخرائی
-- ایناز میمنت
-- حبیب الله نبی زاده
-- ریحانه نجفی خسروشاهی
-- ارینا نظری
-- روناک نوراذرخشکناب
-- علی نوربخش
-- علیرضا نوروزبیکی
-- مهراد نیری
-- ارتینا همتی
-- سیدامیرحسین هوائی
-- عبدالمصور ودان
-- علی وکیلی مقدم
-- مهدی پاینده
-- غزال پشت کوهی
-- فرهاد پورکاوه
-- مهدی چکامه
-- علیرضا کفایتی
-- امیرپارسا گرجی
-- امیرمهدی گل احمر
-- زهرا یگانه خوشحال
+</details>

@@ -1,5 +1,7 @@
-# داده‌کاوی
+# Data Mining
 
-دانشگاه صنعتی امیرکبیر
+Amirkabir University of Technology
 
-- [پاییز ۱۴۰۵ · Fall2026](./Fall2026/README.md)
+## Semesters
+
+- [Fall 2026](Fall2026/README.md)

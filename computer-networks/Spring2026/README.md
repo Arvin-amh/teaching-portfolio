@@ -1,92 +1,82 @@
-# شبکه‌های کامپیوتری | بهار ۱۴۰۵
+# Computer Networks · Spring 2026
 
-دانشگاه صنعتی امیرکبیر · دانشکدهٔ مهندسی کامپیوتر
+Amirkabir University of Technology · Department of Computer Engineering
 
-## تیم تدریس
+## Teaching team
 
-### گروه 02
+- **Instructor** · Dr. Seyed Pouya Hejazi
+- **Teaching Assistant** · Arvin Amirhosseini
+- **Teaching team** · Mahla Sharifi, Moein Enayati, Forouzan Ghavidel Moafi, and Mahdi Najibpour
 
-- **استاد:** دکتر سیدپویا حجازی
-- **آروین امیرحسینی:** تدریسیار. عنوان سرتدریسیار در منابع تأییدشدهٔ این گروه مشخص نشده است.
-- **نام‌های دارای وضعیت «بدون هیچ نقشی» در Courses:** مهلا شریفی، معین عنایتی، فروزان قویدل معافی، مهدی نجیب پور
-- [صفحهٔ درس در Courses](https://courses.aut.ac.ir/course/view.php?id=108239) · [فهرست کاربران](https://courses.aut.ac.ir/user/index.php?id=108239)
+## Assignment and project schedule
 
-## منابع آموزشی
+Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
 
-### تمرین‌ها
+| Activity | Opens | Due |
+| --- | --- | --- |
+| Homework 1 | 2026-04-07 00:00 | 2026-04-21 23:59 |
+| Homework 2 | 2026-04-21 23:59 | 2026-05-10 23:59 |
+| Homework 3 | 2026-06-03 00:00 | 2026-06-15 23:59 |
+| Homework 4 | 2026-06-15 00:00 | 2026-06-26 23:59 |
+| Homework 5 | — | — |
+| Project 1 | 2026-05-23 00:00 | 2026-06-15 23:59 |
+| Project 2 | 2026-06-23 00:00 | 2026-07-25 07:59 |
 
-- [CN_HW1.pdf](assignments/CN_HW1.pdf)
-- [CN_HW2.pdf](assignments/CN_HW2.pdf)
-- [CN_HW3.pdf](assignments/CN_HW3.pdf)
-- [CN_HW4.pdf](assignments/CN_HW4.pdf)
-- [CN_HW5.pdf](assignments/CN_HW5.pdf)
+## Student rosters
 
-### پروژه‌ها
+Names are romanized from the enrollment records.
 
-- [CN_PROJ2.pdf](projects/CN_PROJ2.pdf)
+<details>
+<summary>Section 02 · 49 students</summary>
 
-### پاسخ‌نامه‌ها
+- Reza Esfandiari
+- Alireza Athari Fard
+- Mohammadmahdi Baseri
+- Amirhossein Bagheri Baboukani
+- Ali Mokhtar Bakhtiari
+- Matin Badri Zadeh
+- Mahdieh Tahami
+- Parsa Hamidi
+- Seyed Adnan Heidari Khormizi
+- Amirmohammad Khaleghi
+- Seyed Alireza Khosravi
+- Mohammadhossein Khatib Zadeh
+- Amirreza Daneshvar
+- Amirali Zakeri
+- Nikan Rajabi
+- Amirali Rahimi
+- Kasra Rezaei
+- Amin Rezaeian Lanbaran
+- Delaram Rouhani
+- Saba Saadat Nia
+- Erfan Salman Taheri
+- Mohammadmahdi Salmani Arani
+- Sadra Shadmehri
+- Bita Shayegan
+- Mohammadreza Shafiei Darian
+- Soha Sadeghi
+- Pouria Sadeghi
+- Mohammadhossein Salehi Nejad
+- Amirreza Sabbagh Samakoush
+- Alireza Sahraian
+- Mohammadsadreddin Ziaoddini
+- Heba Assaf
+- Atena Askari Doulabi
+- Nika Feizi
+- Fatemeh Ghanbari
+- Mohammadreza Mobasheri Damneh
+- Ali Mohammadi Adargani
+- Sadaf Moradi
+- Mohammadsina Mansouri
+- Roz Nazeri
+- Ali Nourouzi
+- Alireza Nikouei
+- Elena Hedayat Shodeh
+- Gholam Reza Hemmat
+- Amirhossein Pouri
+- Elham Pouryousefi
+- Ashkan Chaji
+- Mahdi Chakameh
+- Mohammad Keyvani Far
 
-- [CN_HW1_Solutions.pdf](solutions/CN_HW1_Solutions.pdf)
-- [CN_HW2_ANS.pdf](solutions/CN_HW2_ANS.pdf)
-- [CN_HW4_Answers.pdf](solutions/CN_HW4_Answers.pdf)
-
-### اطلاعیه‌های آموزشی
-
-- [bale-channel.md](announcements/bale-channel.md) · 2026-04-07 21:12 تهران (انتشار در Courses) · [منبع](https://courses.aut.ac.ir/mod/forum/discuss.php?d=53597)
-
-## فهرست دانشجویان
-
-نام‌ها به همان صورتی آمده‌اند که در فهرست کاربران Courses با نقش «دانشجو» ثبت شده‌اند.
-
-### گروه 02 · 49 دانشجو
-
-- رضا اسفندیاری
-- علیرضا اطهری فرد
-- محمدمهدی باصری
-- امیرحسین باقری بابوکانی
-- علی مختار بختیاری
-- متین بدری زاده
-- مهدیه تهامی
-- پارسا حمیدی
-- سیدعدنان حیدری خورمیزی
-- امیرمحمد خالقی
-- سیدعلیرضا خسروی
-- محمدحسین خطیب زاده
-- امیررضا دانشور
-- امیرعلی ذاکری
-- نیکان رجبی
-- امیرعلی رحیمی
-- کسری رضائی
-- امین رضائیان لنبران
-- دلارام روحانی
-- صبا سعادت نیا
-- عرفان سلمان طاهری
-- محمدمهدی سلمانی ارانی
-- صدرا شادمهری
-- بیتا شایگان
-- محمدرضا شفیعی داریان
-- سها صادقی
-- پوریا صادقی
-- محمدحسین صالحی نژاد
-- امیررضا صباغ سماکوش
-- علیرضا صحرائیان
-- محمدصدرالدین ضیاالدینی
-- هبه عساف
-- اتنا عسکری دولابی
-- نیکا فیضی
-- فاطمه قنبری
-- محمدرضا مباشری دمنه
-- علی محمدی ادرگانی
-- صدف مرادی
-- محمدسینا منصوری
-- رز ناظری
-- علی نوروزی
-- علیرضا نیکوئی
-- النا هدایت شده
-- غلام رضا همت
-- امیرحسین پوری
-- الهام پوریوسفی
-- اشکان چاجی
-- مهدی چکامه
-- محمد کیوانی فر
+</details>
