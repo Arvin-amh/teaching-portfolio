@@ -25,8 +25,14 @@
 - [CA_HW2.pdf](assignments/CA_HW2.pdf)
 - [CA_HW3.pdf](assignments/CA_HW3.pdf)
 - [CA_HW4.pdf](assignments/CA_HW4.pdf)
+- [CA_HW5.pdf](assignments/CA_HW5.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1043276)
 - [CA_HW6.pdf](assignments/CA_HW6.pdf)
+- [CA_HW7.pdf](assignments/CA_HW7.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1057268)
 - [CA_HW9.pdf](assignments/CA_HW9.pdf)
+
+### پاسخ‌نامه‌ها
+
+- [CA_HW8_ANS.pdf](solutions/CA_HW8_ANS.pdf) · [منبع](https://courses.aut.ac.ir/mod/assign/view.php?id=1060580)
 
 ### نمونه‌سؤال‌ها
 
