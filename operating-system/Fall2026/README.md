@@ -27,6 +27,8 @@
 ### تمرین‌ها
 
 - [OS_1405_Fall_HW1.pdf](shared/assignments/OS_1405_Fall_HW1.pdf) · 2026-10-15 20:44 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/13)
+- [OS_1405_Fall_HW2.pdf](shared/assignments/OS_1405_Fall_HW2.pdf) · 2026-11-01 12:56 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/21)
+- [OS_1405_Fall_HW3.pdf](shared/assignments/OS_1405_Fall_HW3.pdf) · 2026-11-22 01:54 تهران (انتشار در کانال) · [منبع](https://t.me/OS_Fall2026/32)
 
 ### پروژه‌ها
 
