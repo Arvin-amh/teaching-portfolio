@@ -8,6 +8,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Parsa Exir, Forouzan Ghavidel, Amir Abbas Entezari, Dorsa Shabanian, and Mohammad Mahdi Hosseini
 
+## Telegram
+
+- [Course channel](https://t.me/CN_Fall2026)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

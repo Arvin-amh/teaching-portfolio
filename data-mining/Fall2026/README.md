@@ -16,6 +16,11 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Mohammad Arian Ahmidi, Hossein Rezaeian, Saman Mohammadi Raouf, and Ashkan Mogharrab Razliqi
 
+## Telegram
+
+- [Data Mining Fall 2026 (@DM_Fall_2026)](https://t.me/DM_Fall_2026)
+- [Data Mining Fall 2026 (@DM_Fall1405)](https://t.me/DM_Fall1405)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

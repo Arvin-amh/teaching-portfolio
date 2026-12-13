@@ -8,6 +8,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Parsa Asadi, Mahan Zavari, Mohammad Javad Akbari, Amin Rezaeian Lanbaran, and Behrad Elmi
 
+## Telegram
+
+- [Course channel](https://t.me/os_spring2026)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

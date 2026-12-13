@@ -10,6 +10,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Project team** · Mahan Zavari, Alireza Nikouei, and Pouria Fahimi
 - **Additional course staff** · Behrad Elmi
 
+## Telegram
+
+- [Course channel](https://t.me/OS_Fall2026)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

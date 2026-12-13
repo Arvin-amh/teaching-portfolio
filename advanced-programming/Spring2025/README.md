@@ -12,6 +12,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Project design team** · Sina Sahabi, Armin Hamedazimi, Sina Sadeghi, and Mohammad Reza Mobasheri
 - **Project walkthroughs** · Mohammad Bagher Hosseini and Mahdi Haeri
 
+## Telegram
+
+- [Workshop video channel (invite)](https://t.me/+NNFGQjDwWXdjYzQ0)
+
 ## Weekly support sessions
 
 The ten Java sessions covered object-oriented design, collections, memory, inheritance, UML, exceptions, concurrency, socket programming, and JavaFX. Arvin helped prepare exercises for the first session and contributed slides on object composition and UML.

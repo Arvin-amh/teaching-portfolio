@@ -8,6 +8,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Kaveh Ahmadi, Parsa Salamati Pour, Seyed Arian Mohseni, and Hossein Goudarzi Mojarrad
 
+## Telegram
+
+- [Course channel (invite)](https://t.me/+c2-GKYLN6ks2Yzhk)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

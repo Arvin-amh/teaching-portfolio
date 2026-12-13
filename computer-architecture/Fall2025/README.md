@@ -8,6 +8,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Armin Hamedazimi, Arian Kheirandish, Kourosh Manouchehri Kalantari, and Parsa Hashemi Khorsand
 
+## Telegram
+
+- [Course channel](https://t.me/CA_Fall2025)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.

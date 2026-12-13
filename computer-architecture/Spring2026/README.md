@@ -8,6 +8,10 @@ Amirkabir University of Technology · Department of Computer Engineering
 - **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Arian Kheirandish, Armin Hamedazimi, and Moein Enayati
 
+## Telegram
+
+- [Course channel](https://t.me/CA_Spring2026)
+
 ## Assignment and project schedule
 
 Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
