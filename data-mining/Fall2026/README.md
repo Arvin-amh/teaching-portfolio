@@ -7,13 +7,13 @@ Amirkabir University of Technology · Department of Computer Engineering
 ### Section 01
 
 - **Instructor** · Dr. Maryam Amir Mazlaghani
-- **Teaching Assistant** · Arvin Amirhosseini
+- **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Mohammad Arian Ahmidi, Hossein Rezaeian, Saman Mohammadi Raouf, and Ashkan Mogharrab Razliqi
 
 ### Section 02
 
 - **Instructor** · Dr. Ehsan Nazerfard
-- **Teaching Assistant** · Arvin Amirhosseini
+- **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Mohammad Arian Ahmidi, Hossein Rezaeian, Saman Mohammadi Raouf, and Ashkan Mogharrab Razliqi
 
 ## Telegram
