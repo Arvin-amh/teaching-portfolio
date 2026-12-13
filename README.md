@@ -8,17 +8,17 @@ My teaching, grading, and workshop work by semester.
 
 | Course | Semesters |
 | --- | --- |
-| Computer Architecture | [Spring 2026](computer-architecture/Spring2026/README.md) |
-| Computer Networks | [Fall 2026](computer-networks/Fall2026/README.md) |
-| Operating Systems | [Fall 2026](operating-systems/Fall2026/README.md) |
+| Computer Architecture | [Fall 2025](computer-architecture/Fall2025/README.md) · [Spring 2026](computer-architecture/Spring2026/README.md) |
+| Computer Networks | [Spring 2026](computer-networks/Spring2026/README.md) · [Fall 2026](computer-networks/Fall2026/README.md) |
+| Operating Systems | [Spring 2026](operating-systems/Spring2026/README.md) · [Fall 2026](operating-systems/Fall2026/README.md) |
+| Data Mining | [Spring 2026](data-mining/Spring2026/README.md) |
 
 ## Teaching Assistant
 
 | Course | Semesters |
 | --- | --- |
-| Computer Architecture | [Fall 2025](computer-architecture/Fall2025/README.md) |
-| Computer Networks | [Fall 2025](computer-networks/Fall2025/README.md) · [Spring 2026](computer-networks/Spring2026/README.md) |
-| Operating Systems | [Fall 2025](operating-systems/Fall2025/README.md) · [Spring 2026](operating-systems/Spring2026/README.md) |
+| Computer Networks | [Fall 2025](computer-networks/Fall2025/README.md) |
+| Operating Systems | [Fall 2025](operating-systems/Fall2025/README.md) |
 | Data Mining | [Fall 2026](data-mining/Fall2026/README.md) |
 
 ## Grader

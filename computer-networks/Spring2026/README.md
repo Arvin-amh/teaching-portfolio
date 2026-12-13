@@ -4,11 +4,11 @@
 
 | | |
 | --- | --- |
-| **Role** | Teaching Assistant |
+| **Role** | Head Teaching Assistant |
 | **Instructor** | Dr. Seyed Pouya Hejazi |
 
 ## My contribution
 
-I helped with coursework in a semester that included five homework assignments, worked solutions, and two projects.
+I led the teaching assistant team for a semester that included five homework assignments, worked solutions, and two projects.
 
 [Teaching portfolio](../../README.md)
