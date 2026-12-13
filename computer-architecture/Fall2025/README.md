@@ -5,7 +5,7 @@ Amirkabir University of Technology · Department of Computer Engineering
 ## Teaching team
 
 - **Instructor** · Dr. Hamid Reza Zarandi
-- **Teaching Assistant** · Arvin Amirhosseini
+- **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Armin Hamedazimi, Arian Kheirandish, Kourosh Manouchehri Kalantari, and Parsa Hashemi Khorsand
 
 ## Telegram

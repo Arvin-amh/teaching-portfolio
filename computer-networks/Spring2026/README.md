@@ -5,7 +5,7 @@ Amirkabir University of Technology · Department of Computer Engineering
 ## Teaching team
 
 - **Instructor** · Dr. Seyed Pouya Hejazi
-- **Teaching Assistant** · Arvin Amirhosseini
+- **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Mahla Sharifi, Moein Enayati, Forouzan Ghavidel Moafi, and Mahdi Najibpour
 
 ## Assignment and project schedule

@@ -5,7 +5,7 @@ Amirkabir University of Technology · Department of Computer Engineering
 ## Teaching team
 
 - **Instructor** · Dr. Nastooh Taheri Javan
-- **Teaching Assistant** · Arvin Amirhosseini
+- **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Parsa Asadi, Mahan Zavari, Mohammad Javad Akbari, Amin Rezaeian Lanbaran, and Behrad Elmi
 
 ## Telegram
