@@ -14,7 +14,7 @@ Amirkabir University of Technology · Department of Computer Engineering
 
 ## Assignment and project schedule
 
-Dates use the Gregorian calendar and Tehran time. Opening times marked “estimated” are approximate.
+Dates use the Gregorian calendar and Tehran time.
 
 | Activity | Opens | Due |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Dates use the Gregorian calendar and Tehran time. Opening times marked “estima
 | Homework 3 | 2026-05-19 00:00 | 2026-06-02 23:59 |
 | Homework 4 | 2026-06-08 00:00 | 2026-06-22 23:59 |
 | Homework 5 | 2026-06-24 00:00 | 2026-07-08 23:59 |
-| Final project | 2026-07-09 00:00 (estimated) | 2026-07-15 23:59 |
+| Final project | 2026-07-09 00:00 | 2026-07-15 23:59 |
 
 ## Student rosters
 
