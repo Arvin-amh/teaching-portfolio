@@ -11,7 +11,7 @@ My teaching, grading, and workshop work by semester.
 | Computer Architecture | [Fall 2025](computer-architecture/Fall2025/README.md) · [Spring 2026](computer-architecture/Spring2026/README.md) |
 | Computer Networks | [Spring 2026](computer-networks/Spring2026/README.md) · [Fall 2026](computer-networks/Fall2026/README.md) |
 | Operating Systems | [Spring 2026](operating-systems/Spring2026/README.md) · [Fall 2026](operating-systems/Fall2026/README.md) |
-| Data Mining | [Spring 2026](data-mining/Spring2026/README.md) |
+| Data Mining | [Fall 2026](data-mining/Fall2026/README.md) |
 
 ## Teaching Assistant
 
@@ -19,7 +19,6 @@ My teaching, grading, and workshop work by semester.
 | --- | --- |
 | Computer Networks | [Fall 2025](computer-networks/Fall2025/README.md) |
 | Operating Systems | [Fall 2025](operating-systems/Fall2025/README.md) |
-| Data Mining | [Fall 2026](data-mining/Fall2026/README.md) |
 
 ## Grader
 

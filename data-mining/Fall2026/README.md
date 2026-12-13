@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| **Role** | Teaching Assistant |
+| **Role** | Head Teaching Assistant, both sections |
 | **Instructors** | Dr. Maryam Amir Mazlaghani and Dr. Ehsan Nazerfard |
 
 ## My contribution
