@@ -14,12 +14,12 @@ Amirkabir University of Technology · Department of Computer Engineering
 
 ## Assignment and project schedule
 
-Dates use the Gregorian calendar. All times are local to Tehran. “Opens” is the availability time recorded for the activity.
+Dates use the Gregorian calendar and Tehran time. Opening times marked “estimated” are approximate.
 
 | Activity | Opens | Due |
 | --- | --- | --- |
-| Homework 1 | — | 2025-10-16 23:59 |
-| Homework 2 | — | 2025-10-28 23:59 |
+| Homework 1 | 2025-10-02 00:00 (estimated) | 2025-10-16 23:59 |
+| Homework 2 | 2025-10-18 00:00 (estimated) | 2025-10-28 23:59 |
 | Homework 3 | 2025-10-28 00:00 | 2025-11-11 23:59 |
 | Homework 4 | 2025-11-11 00:00 | 2025-11-25 23:59 |
 | Homework 5 | 2025-11-25 00:00 | 2025-12-16 23:59 |
