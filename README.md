@@ -20,6 +20,12 @@ My teaching, grading, and workshop work by semester.
 | Computer Networks | [Fall 2025](computer-networks/Fall2025/README.md) |
 | Operating Systems | [Fall 2025](operating-systems/Fall2025/README.md) |
 
+## Teaching Assistant & Scrum Master
+
+| Course | Semesters |
+| --- | --- |
+| Software Engineering 1 | [Fall 2025](software-engineering-1/Fall2025/README.md) · [Fall 2026](software-engineering-1/Fall2026/README.md) |
+
 ## Grader
 
 | Course | Semesters |
