@@ -24,9 +24,9 @@ I led the teaching assistant team and supported homework, worked solutions, and 
 - **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Parsa Asadi, Mahan Zavari, Mohammad Javad Akbari, Amin Rezaeian Lanbaran, and Behrad Elmi
 
-## Telegram
+## Course channel
 
-- [Course channel](https://t.me/os_spring2026)
+- [Course channel on Bale (@os_spring2026)](https://ble.ir/os_spring2026)
 
 ## Assignment and project schedule
 

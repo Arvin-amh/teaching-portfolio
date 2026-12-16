@@ -25,9 +25,9 @@ I coordinated the assignment and solution workflow, with review material on numb
 - **Head Teaching Assistant** · Arvin Amirhosseini
 - **Teaching team** · Arian Kheirandish, Armin Hamedazimi, and Moein Enayati
 
-## Telegram
+## Course channel
 
-- [Course channel](https://t.me/CA_Spring2026)
+- [Course channel on Bale (@ca_spring2026)](https://ble.ir/ca_spring2026)
 
 ## Assignment and project schedule
 
