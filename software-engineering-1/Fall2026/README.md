@@ -22,7 +22,7 @@ I mentor the Tea++ team as their scrum master on the Route Design service of thi
 | Phase | Document |
 | --- | --- |
 | 2 · Service selection | [P2.pdf](https://t.me/aut_se1_40501/20) |
-| 3 | [P3.pdf](https://t.me/aut_se1_40501/22) |
+| 3 · Scenarios and requirements breakdown | [P3.pdf](https://t.me/aut_se1_40501/22) |
 | Scrum meeting report template | [SE1_Meeting_P3_Template.docx](https://t.me/aut_se1_40501/29) |
 
 [Teaching portfolio](../../README.md)

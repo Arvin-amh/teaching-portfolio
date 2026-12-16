@@ -33,10 +33,10 @@ Thirteen teams built the services of one travel platform in a shared Django repo
 | --- | --- |
 | 1 · Team forming and SWOT | [SE1_P1.zip](https://t.me/AUT_Software_Engineering/4) |
 | 2 · Service selection | [SE1_P2.pdf](https://t.me/AUT_Software_Engineering/9) |
-| 3 | [SE1_P3.pdf](https://t.me/AUT_Software_Engineering/17) |
+| 3 · Scenarios and requirements breakdown | [SE1_P3.pdf](https://t.me/AUT_Software_Engineering/17) |
 | 4 | [SE_P4.pdf](https://t.me/AUT_Software_Engineering/22) |
-| 5 | [SE_P5.pdf](https://t.me/AUT_Software_Engineering/27) |
-| 6 | [SE1_P6.pdf](https://t.me/AUT_Software_Engineering/31) |
+| 5 · Database design and service architecture | [SE_P5.pdf](https://t.me/AUT_Software_Engineering/27) |
+| 6 · UML diagrams | [SE1_P6.pdf](https://t.me/AUT_Software_Engineering/31) |
 | 7 · Implementation and delivery | [SE1_P7.pdf](https://t.me/AUT_Software_Engineering/43) |
 
 [Enterprise Architect video walkthrough](https://t.me/AUT_Software_Engineering/32) (five parts)
